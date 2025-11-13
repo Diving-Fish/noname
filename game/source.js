@@ -419,6 +419,11 @@ window.noname_source_list = [
 	"character/yingbian/translate.js",
 	"character/yingbian/voices.js",
 
+	"character/baguosha/character.js",
+	"character/baguosha/index.js",
+	"character/baguosha/skill.js",
+	"character/baguosha/translate.js",
+
 	"font/motoyamaru.woff2",
 	"font/suits.woff2",
 

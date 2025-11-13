@@ -4,6 +4,7 @@ window.noname_package = {
 		standard: "标准",
 		shenhua: "神话再临",
 		extra: "神将",
+		baguosha: "吧国杀",
 		//一将成名+界限突破
 		yijiang: "一将成名",
 		refresh: "界限突破",
